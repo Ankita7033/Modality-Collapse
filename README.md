@@ -174,9 +174,6 @@ anything shown on the site no longer matches `results/` or the checkpoints.
 
 - *Feature Scale as a Hidden Per-Modality Learning Rate: When Masked-Accuracy Dominance Misleads*.
   A. Maji and G. Lalith. [`research_paper/main.pdf`](research_paper/main.pdf)
-- *When Scale Silences a Modality: Disentangling Representation Magnitude, Optimization Dynamics,
-  and Evaluation Artifacts in Multimodal Collapse*. A. Maji and G. Lalith.
-  Source in [`research_paper/ca_paper.tex`](research_paper/paper.tex).
 
 ## License
 
